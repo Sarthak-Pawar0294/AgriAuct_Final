@@ -1,0 +1,7 @@
+-- DEPRECATED: This file previously DROPped tables and deleted data.
+-- Use supabase/migration.sql instead (safe, non-destructive).
+--
+-- Your live project already uses the new schema:
+--   users, listings (title/seller_id/base_price/...), bids (bidder_id)
+--
+-- See supabase/migration.sql
